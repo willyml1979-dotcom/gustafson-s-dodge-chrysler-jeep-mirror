@@ -1,10 +1,26 @@
 {
   "dealership": "Gustafson S Dodge Chrysler Jeep",
-  "generated_at": "2026-11-18T21:54:01",
-  "vehicle_count": 88,
+  "generated_at": "2026-12-09T21:00:54",
+  "vehicle_count": 91,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Dodge Journey 2010 for salein Williams Lake near Quesnel",
+      "vin": "3D4PH6FV4AT217717",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/01e85624cb97.html",
+      "condition": "used",
+      "price": 6995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2015 for salein Williams Lake near Quesnel",
+      "vin": "1FMCU9GX0FUC84011",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/142b594776ba.html",
+      "condition": "used",
+      "price": 9995.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "RAM 2500 2015 for salein Williams Lake near Quesnel",
       "vin": "3C6UR5JL0FG614393",
@@ -46,19 +62,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Dodge Durango 2019 for salein Williams Lake near Quesnel",
-      "vin": "1C4SDJETXKC558705",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/69700998787e.html",
+      "name": "RAM 3500 2019 for salein Williams Lake near Quesnel",
+      "vin": "3C63R3PL6KG528474",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/d1bfc047166b.html",
       "condition": "used",
-      "price": 23995.0,
+      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Dodge Grand Caravan 2019 for salein Williams Lake near Quesnel",
-      "vin": "2C4RDGBG5KR719218",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/889aced7546a.html",
+      "name": "GMC Sierra 1500 2020 for salein Williams Lake near Quesnel",
+      "vin": "1GTU9DED9LZ369904",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/434cd3b26a3d.html",
       "condition": "used",
-      "price": 14995.0,
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 3500 2020 for salein Williams Lake near Quesnel",
+      "vin": "3C63R3JL5LG223994",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/78672d03f7ef.html",
+      "condition": "used",
+      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
@@ -70,27 +94,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Seltos 2021 for salein Williams Lake near Quesnel",
-      "vin": "KNDETCA24M7144890",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/21eeef380dbd.html",
-      "condition": "used",
-      "price": 21995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "RAM 3500 2021 for salein Williams Lake near Quesnel",
       "vin": "3C63R3HL9MG602813",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/5e2d0f094a10.html",
       "condition": "used",
       "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Atlas 2021 for salein Williams Lake near Quesnel",
-      "vin": "1V2LR2CA7MC517107",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/f78b6ed8861f.html",
-      "condition": "used",
-      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -122,6 +130,14 @@
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/18858b1f1677.html",
       "condition": "used",
       "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sportage 2024 for salein Williams Lake near Quesnel",
+      "vin": "KNDPUCDFXR7226537",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/78ca421d4540.html",
+      "condition": "used",
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -245,6 +261,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2010 Dodge Journey AWD 4dr R/T | SOLD AS-IS TOW AWAY SPECIAL |in Williams Lake near Quesnel",
+      "vin": "3D4PH6FV4AT217717",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/599766e6cbc3.html",
+      "year": 2010,
+      "make": "Dodge",
+      "model": "Journey",
+      "condition": "used",
+      "price": 6995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Ford Escape 4WD 4dr SE | SOLD AS IS TOW AWAY SPECIAL | 128,289Kms |in Williams Lake near Quesnel",
+      "vin": "1FMCU9GX0FUC84011",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/d35ca0fccaba.html",
+      "year": 2015,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used",
+      "price": 9995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2015 RAM 2500 SLT | 8' Box | 4X4 | Remote Start | 6.7L Cummins |in Williams Lake near Quesnel",
       "vin": "3C6UR5JL0FG614393",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/10c0425b0ec5.html",
@@ -296,7 +334,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 24995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -311,25 +349,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Dodge Durango Citadel Platinum AWDin Williams Lake near Quesnel",
-      "vin": "1C4SDJETXKC558705",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/b6e0c39891e9.html",
+      "name": "2019 RAM 3500 Limited Mega Cab | Aisin HO | Sunroof |in Williams Lake near Quesnel",
+      "vin": "3C63R3PL6KG528474",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/f8562d573cf6.html",
       "year": 2019,
-      "make": "Dodge",
-      "model": "Durango Citadel Platinum AWDin Williams Lake near Quesnel",
+      "make": "RAM",
+      "model": "3500",
       "condition": "used",
-      "price": 23995.0,
+      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Dodge Grand Caravan Canada Value Packagein Williams Lake near Quesnel",
-      "vin": "2C4RDGBG5KR719218",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/7b367d8f3d06.html",
-      "year": 2019,
-      "make": "Dodge",
-      "model": "Grand Caravan Canada Value Packagein Williams Lake near Quesnel",
+      "name": "2020 GMC Sierra 1500 SLT | Sunroof | Heated Seats | Heated Wheel | Remote Start |in Williams Lake near Quesnel",
+      "vin": "1GTU9DED9LZ369904",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/d6c60db9d1a9.html",
+      "year": 2020,
+      "make": "GMC",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 14995.0,
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 RAM 3500 Laramie | AISIN HO | 189L Fuel Tank | Camper Prep | Sunroof | Levelled w/ Fox Shox |in Williams Lake near Quesnel",
+      "vin": "3C63R3JL5LG223994",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/b6d2d947d72a.html",
+      "year": 2020,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
@@ -341,17 +390,6 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 36995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Kia Seltos SX Turbo AWDin Williams Lake near Quesnel",
-      "vin": "KNDETCA24M7144890",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/d622216768ef.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Seltos SX Turbo AWDin Williams Lake near Quesnel",
-      "condition": "used",
-      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
@@ -374,17 +412,6 @@
       "model": "3500",
       "condition": "used",
       "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Volkswagen Atlas Comfortline 3.6L V6 | Heated Seats+Wheel | Remote Start | Tow Hitch | 7 Passenger |in Williams Lake near Quesnel",
-      "vin": "1V2LR2CA7MC517107",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/6eb46df5b641.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -442,14 +469,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 RAM 3500 Tradesman 4x4 Crew Cab 6'4\" Box | WARRANTY |in Williams Lake near Quesnel",
-      "vin": "3C63R3CL2RG297444",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/0fb956cad9be.html",
+      "name": "2024 Kia Sportage LX AWD | Remote Start | Heated Seats | CarPlay | New Wheels+Tires |in Williams Lake near Quesnel",
+      "vin": "KNDPUCDFXR7226537",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/5b027876452f.html",
       "year": 2024,
-      "make": "RAM",
-      "model": "3500",
+      "make": "Kia",
+      "model": "Sportage",
       "condition": "used",
-      "price": 64995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -471,7 +498,7 @@
       "make": "RAM",
       "model": "3500",
       "condition": "used",
-      "price": 81995.0,
+      "price": 79995.0,
       "price_currency": "CAD"
     },
     {

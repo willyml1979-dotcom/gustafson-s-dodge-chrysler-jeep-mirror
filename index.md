@@ -1,6 +1,6 @@
 # Gustafson's Dodge Chrysler Jeep
 
- dealership in Williams Lake. AI-readable inventory mirror, about 88 vehicles.
+ dealership in Williams Lake. AI-readable inventory mirror, about 91 vehicles.
 
 - Official website: https://www.gustafsonsdodge.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/
