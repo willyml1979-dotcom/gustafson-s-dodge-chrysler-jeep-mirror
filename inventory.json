@@ -1,6 +1,6 @@
 {
   "dealership": "Gustafson S Dodge Chrysler Jeep",
-  "generated_at": "2026-12-09T21:00:54",
+  "generated_at": "2026-12-10T19:05:42",
   "vehicle_count": 91,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -182,10 +182,10 @@
     },
     {
       "name": "Jeep Compass 2026 for salein Williams Lake near Quesnel",
-      "vin": "3C4NJDANXTT156249",
+      "vin": "3C4NJDBN6TT212718",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/a2bb9671b2ac.html",
       "condition": "new",
-      "price": 34890.0,
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -193,7 +193,7 @@
       "vin": "1C4RJHAG6TC317024",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/c0fa251229b5.html",
       "condition": "new",
-      "price": 62880.0,
+      "price": 60880.0,
       "price_currency": "CAD"
     },
     {
@@ -201,7 +201,7 @@
       "vin": "1C4PJXDG6TW167928",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/5a9655902156.html",
       "condition": "new",
-      "price": 56500.0,
+      "price": 57499.0,
       "price_currency": "CAD"
     },
     {
@@ -209,7 +209,7 @@
       "vin": "1C6RRFCG9TN388966",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/b1561b28ab5c.html",
       "condition": "new",
-      "price": 57995.0,
+      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
@@ -546,17 +546,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Jeep Cherokee Laredoin Williams Lake near Quesnel",
-      "vin": "3C4PJMB2XTT256364",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/6be1257bc5d6.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Jeep Cherokee Limitedin Williams Lake near Quesnel",
       "vin": "3C4PJMB22TT249795",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/143dfb189f71.html",
@@ -601,17 +590,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Jeep Compass Sport 4x4 | Heated Seats |in Williams Lake near Quesnel",
-      "vin": "3C4NJDANXTT156249",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/11b119e5eeb1.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "new",
-      "price": 34890.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Jeep Compass Northin Williams Lake near Quesnel",
       "vin": "3C4NJDBN6TT212718",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/4e63e83f1c63.html",
@@ -619,7 +597,7 @@
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 40885.0,
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -630,7 +608,7 @@
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 41085.0,
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -641,7 +619,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "new",
-      "price": 63380.0,
+      "price": 61380.0,
       "price_currency": "CAD"
     },
     {
@@ -652,7 +630,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "new",
-      "price": 70280.0,
+      "price": 68280.0,
       "price_currency": "CAD"
     },
     {
@@ -663,7 +641,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "new",
-      "price": 88475.0,
+      "price": 80975.0,
       "price_currency": "CAD"
     },
     {
@@ -674,7 +652,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "new",
-      "price": 62880.0,
+      "price": 60880.0,
       "price_currency": "CAD"
     },
     {
@@ -685,7 +663,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 56500.0,
+      "price": 57499.0,
       "price_currency": "CAD"
     },
     {
@@ -696,7 +674,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 57995.0,
+      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
@@ -707,7 +685,7 @@
       "make": "RAM",
       "model": "3500",
       "condition": "new",
-      "price": 85900.0,
+      "price": 80995.0,
       "price_currency": "CAD"
     },
     {
@@ -718,7 +696,51 @@
       "make": "RAM",
       "model": "3500",
       "condition": "new",
-      "price": 81995.0,
+      "price": 79995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 RAM 3500 Big Hornin Williams Lake near Quesnel",
+      "vin": "3C63R3HL8TG329149",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/383d7a48adf9.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 87595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 RAM 3500 Big Hornin Williams Lake near Quesnel",
+      "vin": "3C63R3HL6TG329148",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/da9cba10a504.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 87495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 RAM 3500 Big Hornin Williams Lake near Quesnel",
+      "vin": "3C63R3HL0TG329145",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/be14a1f63efb.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 87495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 RAM 3500 Big Hornin Williams Lake near Quesnel",
+      "vin": "3C63R3HL3TG329124",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/5d9a5372f314.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 86995.0,
       "price_currency": "CAD"
     },
     {
@@ -884,28 +906,6 @@
       "model": "3500",
       "condition": "new",
       "price": 87360.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 RAM 3500 Tradesmanin Williams Lake near Quesnel",
-      "vin": "3C63R3CL3VG416418",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/f502b6f8bf37.html",
-      "year": 2027,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 90765.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 RAM 3500 Tradesmanin Williams Lake near Quesnel",
-      "vin": "3C63R3CL5VG416419",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/new/6a031dcf2ae8.html",
-      "year": 2027,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 90765.0,
       "price_currency": "CAD"
     }
   ]
