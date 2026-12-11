@@ -1,6 +1,6 @@
 {
   "dealership": "Gustafson S Dodge Chrysler Jeep",
-  "generated_at": "2026-12-10T19:05:42",
+  "generated_at": "2026-12-10T22:02:22",
   "vehicle_count": 91,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -42,7 +42,7 @@
       "vin": "1C4NJRAB7HD125623",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/c96d13ec897d.html",
       "condition": "used",
-      "price": 14995.0,
+      "price": 13995.0,
       "price_currency": "CAD"
     },
     {
@@ -50,7 +50,7 @@
       "vin": "1C4BJWEG8JL904029",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/fca854384f3e.html",
       "condition": "used",
-      "price": 24995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -58,7 +58,7 @@
       "vin": "5XYPGDA37JG366205",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-dodge-chrysler-jeep-mirror/used/48760ccdefce.html",
       "condition": "used",
-      "price": 19995.0,
+      "price": 17995.0,
       "price_currency": "CAD"
     },
     {
@@ -312,7 +312,7 @@
       "make": "Jeep",
       "model": "Patriot",
       "condition": "used",
-      "price": 14995.0,
+      "price": 13995.0,
       "price_currency": "CAD"
     },
     {
@@ -345,7 +345,7 @@
       "make": "Kia",
       "model": "Sorento",
       "condition": "used",
-      "price": 19995.0,
+      "price": 17995.0,
       "price_currency": "CAD"
     },
     {
